@@ -6,6 +6,8 @@ import { ThemeProvider } from "@/components/theme-provider"
 import SimpleHeader from "@/components/simple-header"
 import FloatingNav from "@/components/floating-nav"
 import { Inter, IBM_Plex_Mono } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/react'
+import { GoogleAnalytics } from '@next/third-parties/google'
 
 // Typography system as per brand guidelines
 const inter = Inter({
@@ -45,11 +47,11 @@ export default function RootLayout({
             <FloatingNav />
           </div>
         </ThemeProvider>
+        <Analytics />
+        {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && (
+          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
+        )}
       </body>
     </html>
   )
 }
-
-
-
-import './globals.css'

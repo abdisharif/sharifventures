@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { Button } from "@/components/ui/button"
 import { Mail, MapPin, Clock, MessageCircle, Users, Lightbulb } from "lucide-react"
+import { trackFormSubmission } from "@/lib/analytics"
 
 export default function ImmersiveContactView() {
   const [scrollY, setScrollY] = useState(0)
@@ -168,7 +169,11 @@ export default function ImmersiveContactView() {
 
             {/* Contact Form */}
             <div className="bg-white rounded-lg p-8 border border-gray-100 shadow-sm">
-              <form className="space-y-6">
+              <form className="space-y-6" onSubmit={(e) => {
+                e.preventDefault()
+                trackFormSubmission('contact')
+                alert('Message sent! We\'ll get back to you within 24 hours.')
+              }}>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="name" className="text-sm font-medium text-brand-primary">

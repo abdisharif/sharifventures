@@ -10,6 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
 import { X, Code, Lightbulb, Users, Award, Target, Briefcase } from "lucide-react"
 import Link from "next/link"
+import { trackEvent, trackFormSubmission, ANALYTICS_EVENTS } from "@/lib/analytics"
 
 export default function JoinUsView() {
   const [openModal, setOpenModal] = useState<string | null>(null)
@@ -356,8 +357,16 @@ export default function JoinUsView() {
 
 // Core Track Application Form
 function CoreTrackForm({ onClose }: { onClose: () => void }) {
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault()
+    trackFormSubmission('core_track')
+    // Here you would normally send the form data to your backend
+    alert('Application submitted! We\'ll be in touch soon.')
+    onClose()
+  }
+
   return (
-    <form className="space-y-6">
+    <form className="space-y-6" onSubmit={handleSubmit}>
       <div className="grid grid-cols-2 gap-4">
         <div className="space-y-2">
           <Label htmlFor="core-name">Full Name</Label>
@@ -449,8 +458,16 @@ function CoreTrackForm({ onClose }: { onClose: () => void }) {
 
 // Pipeline Track Application Form
 function PipelineTrackForm({ onClose }: { onClose: () => void }) {
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault()
+    trackFormSubmission('pipeline_track')
+    // Here you would normally send the form data to your backend
+    alert('Application submitted! We\'ll be in touch soon.')
+    onClose()
+  }
+
   return (
-    <form className="space-y-6">
+    <form className="space-y-6" onSubmit={handleSubmit}>
       <div className="grid grid-cols-2 gap-4">
         <div className="space-y-2">
           <Label htmlFor="pipeline-name">Full Name</Label>

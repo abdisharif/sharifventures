@@ -39,44 +39,44 @@ export const labProjects: LabProject[] = [
     title: "Refines.ai",
     slug: "refines-ai",
     description: "A safety layer SDK designed for Large Language Models, providing tools and frameworks to enhance security and reliability of LLM applications.",
-    longDescription: "Refines.ai offers the Refines SDK, a comprehensive safety layer for Large Language Models. The SDK provides developers with tools and frameworks to enhance the security and reliability of LLM applications. By integrating the Refines SDK, developers can implement safety measures that mitigate risks associated with LLM deployments, ensuring more robust and trustworthy AI systems.",
+    longDescription: "Refines.ai is evolving from a successful NPM package (1000+ downloads) into a comprehensive API platform for LLM safety. Originally launched as an SDK, we're now developing a full API platform that will provide advanced content filtering, bias detection algorithms, safety monitoring, and governance tools. This transition allows organizations to integrate LLM safety measures more easily while maintaining ethical standards and regulatory compliance.",
     category: "AI",
     status: "in-progress",
     progress: 65,
     image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=3840&h=2160&fit=crop&crop=center&q=90",
-    date: "2023-12-15",
+    date: "2025-07-25",
     technologies: ["Python", "TensorFlow", "PyTorch", "FastAPI", "Docker", "Kubernetes", "React", "TypeScript"],
     tags: ["AI Safety", "LLM", "SDK", "Machine Learning", "Responsible AI", "Content Filtering"],
     url: "https://refines.ai",
     metrics: {
-      users: 850,
-      revenue: "Enterprise B2B",
-      growth: "200% YoY"
+      users: "1000+",
+      revenue: "API Platform (In Development)",
+      growth: "Legacy NPM Package"
     },
     team: {
-      size: 6,
-      leads: ["Abdirahim Mohamed", "AI Safety Lead", "SDK Architecture Lead"]
+      size: 1,
+      leads: ["Abdirahim Mohamed"]
     },
     timeline: {
-      started: "2023-04-01",
+      started: "2025-07-25",
       milestones: [
         {
-          date: "2023-06-15",
+          date: "2025-07-25",
           title: "Core SDK Development",
           description: "Built foundational safety filtering algorithms and bias detection systems"
         },
         {
-          date: "2023-09-20",
+          date: "2025-07-26",
           title: "Beta Release",
-          description: "Released SDK to select enterprise partners for testing and feedback"
+          description: "Released SDK as a NPM package for testing and feedback"
         },
         {
-          date: "2023-12-15",
+          date: "2025-07-26",
           title: "Public Launch",
           description: "Full SDK release with comprehensive documentation and enterprise support"
         },
         {
-          date: "2024-02-10",
+          date: "2025-07-20",
           title: "Advanced Governance",
           description: "Added AI governance dashboard and compliance reporting features"
         }
