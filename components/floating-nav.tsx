@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button"
 const navItems = [
   { name: "Home", href: "/", icon: Home },
   { name: "Labs", href: "/labs", icon: Beaker },
-  { name: "Pipeline", href: "/pipeline", icon: Users, highlight: true },
+  { name: "Join Us", href: "/join", icon: Users, highlight: true },
   { name: "Journey", href: "/journey", icon: BookOpen },
   { name: "About", href: "/about", icon: User },
   { name: "Contact", href: "/contact", icon: Mail },

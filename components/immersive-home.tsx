@@ -231,7 +231,7 @@ export default function ImmersiveHome() {
                 size="lg" 
                 className="bg-brand-gold hover:bg-brand-gold/90 text-white px-8 py-3"
               >
-                <Link href="/pipeline">Learn About Pipeline</Link>
+                <Link href="/join">Join Our Team</Link>
               </Button>
             </div>
           </section>

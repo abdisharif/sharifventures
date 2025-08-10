@@ -184,8 +184,8 @@ export default function ImmersiveLabsView() {
             size="lg"
             className="bg-brand-gold hover:bg-brand-gold/90 text-white px-8 py-3 font-medium"
           >
-            <Link href="/pipeline">
-              Join the Pipeline
+            <Link href="/join">
+              Join Our Team
             </Link>
           </Button>
         </div>
